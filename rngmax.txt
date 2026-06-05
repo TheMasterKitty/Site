@@ -1,0 +1,1 @@
+RNGMAX stores no identifiable data from anyone. It only stores the amount of total commands ran in the past week for statistics without any information attached.

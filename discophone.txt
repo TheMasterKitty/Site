@@ -1,0 +1,1 @@
+Discophone stores no data on anyone and just echos your messages.
