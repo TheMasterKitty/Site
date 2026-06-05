@@ -1,0 +1,1 @@
+Prove It stores no data. The proof text generated contains all information about a message, nothing is stored about any messages.
