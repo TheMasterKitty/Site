@@ -1,1 +1,21 @@
 RNGMAX stores no identifiable data from anyone. It only stores the amount of total commands ran in the past week for statistics without any information attached.
+Excluding Discord, the APIs used by RNGMAX are as follows:
+
+It uses the following APIs that are not linked to any command:
+latest.currency-api.pages.dev's API for all currency data (no data is sent)
+top.gg's API for sending the total server count
+
+It uses the following APIs when you run specific commands:
+/fact - uselessfacts.jsph.pl (no data is sent)
+/joke - icanhazdadjoke.com (no data is sent)
+/quote - dummyjson.com (no data is sent)
+/retranslate - Google Translate's API (the input or translated text is sent to the API along with a random language to convert to until it goes back to English)
+/riddle - riddles-api.vercel.app (no data is sent)
+/animal - api.thecatapi.com (no data is sent)
+/animal - dog.ceo (no data is sent)
+/animal - api.bunnies.io (no data is sent)
+/animal - random-d.uk (no data is sent)
+/animal - some-random-api.com (no data is sent)
+/animal - frogs.media (no data is sent)
+
+No data is cached, it is all processed at the time of the command. Some commands like games (/connect4, /chess, etc.) store additional data hidden in the message response that gets processed when interacting with the message.

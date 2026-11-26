@@ -1,1 +1,10 @@
-MeowTiers stores absolutely zero data.
+It uses Mojang's API for converting between UUIDs and IGNs.
+
+It uses the following websites' APIs for looking up tiers and Discord-to-IGN conversions:
+mctiers.net, subtiers.net, pvptiers.com, tiertests.com, pvphq.com, mcpvp.com
+
+It uses api.mcsrvstat.us to fetch server statistics for /serverstats
+
+Their data privacy may vary.
+
+MeowTiers will temporarily cache data from all APIs used to make repeated responses faster. It does not store any identifiable data other than the UUID/username of the player who was looked up and any public data found from those APIs to be returned by MeowTiers.
